@@ -1,5 +1,3 @@
-# Sjejeoem
-Akmekekr
 <!DOCTYPE html>
 <html lang="en">
 <head>
